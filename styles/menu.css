@@ -1,7 +1,6 @@
 .menu {
     background-color: #1A4444;
 
-
 }
 
 .menu ul {
@@ -37,4 +36,10 @@
     position: absolute;
     left: 0;
     top: 2em;
+}
+.menu ul li ul li:hover>ul {
+    display: initial;
+    position: absolute;
+    left: 100px;
+    top: 0;
 }
