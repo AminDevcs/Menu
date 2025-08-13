@@ -1,0 +1,40 @@
+.menu {
+    background-color: #1A4444;
+
+
+}
+
+.menu ul {
+    padding: 0;
+    margin: 0;
+}
+
+.menu ul li {
+    display: inline-block;
+    padding: 10px;
+    font-size: x-large;
+    background-color: rgb(18, 29, 93);
+    margin: 0 5px;
+    position: relative;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    
+}
+
+.menu ul li ul {
+    display: none;
+}
+
+.menu ul li:hover {
+    background-color: rgb(17, 115, 136);
+}
+
+.menu ul li:hover>ul {
+    display: initial;
+    position: absolute;
+    left: 0;
+    top: 2em;
+}
